@@ -15,6 +15,11 @@ export default function Stopwatch(){
     
     },[isRunning])
 
+
+
+
+
+
     return(
         <>
         <div className="text-xl text-bold">{second}</div>
